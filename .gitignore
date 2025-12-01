@@ -1,0 +1,4 @@
+myenv
+/server/.env
+/server/chroma_store
+/server/uploaded_pdfs
